@@ -1,12 +1,12 @@
-# ESTÜ Erasmus+ staj ilanı takibi
+# ESTÜ UİB duyuru takibi
 
-Her gün 08:33'te (TR) UİB duyurularını tarar. Yeni bir Erasmus+ staj **başvuru** ilanı ya da dil sınavı sonuç duyurusu çıkarsa Telegram'dan mesaj atar.
+Saatte bir [UİB duyurular](https://uib.eskisehir.edu.tr/tr/Duyuru) sayfasını tarar ve **gelen her yeni duyuruyu** (tarih, etiket, başlık, özet ve link ile) Telegram'dan gönderir.
+Telegram'da bota `/kontrol` yazarsan bir sonraki çalışmada tarama sonucunu, yeni duyuru yoksa "✅ Takip çalışıyor" mesajını yollar.
 
 ## Kurulum
 1. Telegram'da **@BotFather** → `/newbot` → bot token'ını al.
 2. Botuna bir mesaj at, sonra `https://api.telegram.org/bot<TOKEN>/getUpdates` adresini aç ve `"chat":{"id": ...}` değerini al.
-3. GitHub'da yeni bir repo aç (private olabilir), bu klasördeki dosyaları yükle.
-4. Repo → Settings → Secrets and variables → Actions → iki secret ekle:
+3. Repo → Settings → Secrets and variables → Actions → iki secret ekle:
    - `TELEGRAM_TOKEN`
    - `TELEGRAM_CHAT_ID`
-5. Actions sekmesi → "ESTU staj ilani takibi" → **Run workflow**. "✅ Takip çalışıyor" mesajı gelirse kurulum tamam.
+4. Actions sekmesi → "ESTU UIB duyuru takibi" → **Run workflow**. "✅ Takip çalışıyor" mesajı gelirse kurulum tamam.

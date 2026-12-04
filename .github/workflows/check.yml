@@ -1,12 +1,12 @@
-name: ESTU staj ilani takibi
+name: ESTU UIB duyuru takibi
 
 on:
   schedule:
-    - cron: "17 * * * *"   # saatte bir: /kontrol komutu + günlük tarama
+    - cron: "17 * * * *"   # saatte bir: yeni duyuru + /kontrol komutu
   workflow_dispatch:
     inputs:
       heartbeat:
-        description: "Yeni ilan yoksa da 'çalışıyor' mesajı gönder"
+        description: "Yeni duyuru yoksa da 'çalışıyor' mesajı gönder"
         default: "1"
 
 permissions:
